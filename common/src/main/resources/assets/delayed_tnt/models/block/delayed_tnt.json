@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "delayed_tnt:block/delayed_tnt_bottom",
+    "up": "delayed_tnt:block/delayed_tnt_top",
+    "north": "delayed_tnt:block/delayed_tnt_side",
+    "south": "delayed_tnt:block/delayed_tnt_side",
+    "west": "delayed_tnt:block/delayed_tnt_side",
+    "east": "delayed_tnt:block/delayed_tnt_side",
+    "particle": "delayed_tnt:block/delayed_tnt_side"
+  }
+}

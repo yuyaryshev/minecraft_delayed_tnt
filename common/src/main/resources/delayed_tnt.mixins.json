@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.yymod.delayedtnt.mixins",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": [
+    "TntBlockMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
